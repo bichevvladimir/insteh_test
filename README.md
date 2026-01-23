@@ -1,5 +1,5 @@
 INSTEH TEST
 
+Сборка ./build.sh
 
-Сборка
-
+Запуск ./startapp.sh
